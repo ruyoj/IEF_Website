@@ -32,7 +32,7 @@ const postSchoolActivities = [
   {
     period: 'Feb-May 2027',
     title: 'Four Months of Guided Research',
-    text: 'Interdisciplinary teams carry out guided research across themes such as the social aspects of cancer, health finance, technical advancement in cancer research, and legal and ethical dimensions, connecting all seven schools of Kathmandu University.',
+    text: 'Interdisciplinary teams carry out guided research across themes such as the social aspects of cancer, health finance, technical advancement in cancer research, and legal and ethical dimensions.',
   },
   {
     period: 'Jun-Jul 2027',
