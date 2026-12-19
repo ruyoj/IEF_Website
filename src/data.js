@@ -3,6 +3,10 @@ import yazminPhoto from './assets/yazmin_mariela.jpeg'
 import mariaPhoto from './assets/maria_del.jpeg'
 import indiraPhoto from './assets/indira_torres.jpeg'
 import elmerPhoto from './assets/elmer.jpeg'
+import gajPhoto from './assets/gaj_gurung.jpeg'
+import kathleenPhoto from './assets/kathleen_agres.jpeg'
+import maxinePhoto from './assets/maxine_caws.jpeg'
+import sriramPhoto from './assets/sriram_haridass.jpeg'
 
 /* ---------- Registration Google Form URL (replace with your live Google Form link) ---------- */
 export const registrationFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSdw6Tj-OJyYEx-GkyxWUeOzTFWimmkDgXxXla0NQPgWyMIjnw/viewform?usp=sharing&ouid=104607720127040270089"
@@ -13,60 +17,59 @@ export const winterSchoolSchedule = [
     day: 'DAY 1',
     date: 'Monday, 11 January 2027',
     rows: [
-      { npt: '07:00 – 07:15', cst: '19:15 – 19:30', session: 'Welcome Remarks', lead: 'Organising Team' },
-      { npt: '07:15 – 07:45', cst: '19:30 – 20:00', session: 'Keynote Speech', lead: 'TBD' },
-      { npt: '07:45 – 08:00', cst: '20:00 – 20:15', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '07:45 – 08:00', cst: '20:00 – 20:15', session: 'Registration', lead: '' },
       { npt: '08:00 – 09:00', cst: '20:15 – 21:15', session: 'Lecture: Artificial Intelligence in Oncology: Transforming Cancer Detection and Diagnosis', lead: 'Prof. Dr. Oscar Eduardo Cigarroa Mayorga' },
       { npt: '09:00 – 09:15', cst: '21:15 – 21:30', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:15 – 10:15', cst: '21:30 – 22:30', session: 'Workshop: Exploring Artificial Intelligence through Medical Image Analysis', lead: 'Prof. Dr. Oscar Eduardo Cigarroa Mayorga' },
-      { npt: '18:30 – 20:30', cst: '—', session: 'Bonfire Night (in person)', lead: 'Organising Team', isEvent: true },
+      { npt: '09:15 – 10:00', cst: '21:30 – 22:15', session: 'Invited Speech', lead: 'TBD' },
+      { npt: '10:00 – 10:15', cst: '22:15 – 22:30', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '10:15 – 11:00', cst: '22:30 – 23:15', session: 'Keynote Speech', lead: 'Mr. Sriram Haridass, Country Representative UNFPA' },
+      { npt: '11:00 – 11:30', cst: '23:15 – 23:45', session: 'Formal Inauguration Ceremony', lead: '' },
     ],
   },
   {
     day: 'DAY 2',
     date: 'Tuesday, 12 January 2027',
     rows: [
-      { npt: '07:00 – 07:30', cst: '19:15 – 19:45', session: 'Keynote Speech', lead: 'TBD' },
-      { npt: '07:30 – 07:45', cst: '19:45 – 20:00', session: 'Short Break', lead: '', isBreak: true },
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Lecture: Functional Nanomaterials for Next-Generation Cancer Diagnostics', lead: 'Prof. Dr. Yazmín Mariela Hernández Rodríguez' },
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:00 – 10:00', cst: '21:15 – 22:15', session: 'Workshop: Designing Nanobiosensors for Early Cancer Detection', lead: 'Prof. Dr. Yazmín Mariela Hernández Rodríguez' },
-      { npt: '14:00 – 17:00', cst: '—', session: 'Heritage Visit (in person)', lead: 'Organising Team', isEvent: true },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech', lead: 'TBD' },
+      { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech', lead: 'TBD' },
+      { npt: '14:00 – 17:00', cst: '—', session: 'Heritage Visit (in person)', lead: '' },
     ],
   },
   {
     day: 'DAY 3',
     date: 'Wednesday, 13 January 2027',
     rows: [
-      { npt: '07:00 – 07:30', cst: '19:15 – 19:45', session: 'Keynote Speech', lead: 'TBD' },
-      { npt: '07:30 – 07:45', cst: '19:45 – 20:00', session: 'Short Break', lead: '', isBreak: true },
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Lecture: Decoding Cancer: Molecular Mechanisms, Biomarkers and Precision Medicine', lead: 'Prof. Dr. María del Rosario Munguía Fuentes' },
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:00 – 10:00', cst: '21:15 – 22:15', session: 'Workshop: From Molecular Biomarkers to Clinical Applications', lead: 'Prof. Dr. María del Rosario Munguía Fuentes' },
-      { npt: '11:00 – 15:00', cst: '—', session: 'Hike (in person)', lead: 'Organising Team', isEvent: true },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech', lead: 'TBD' },
+      { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech', lead: 'TBD' },
+      { npt: '11:00 – 15:00', cst: '—', session: 'Hike (in person)', lead: '' },
     ],
   },
   {
     day: 'DAY 4',
     date: 'Thursday, 14 January 2027',
     rows: [
-      { npt: '07:00 – 07:30', cst: '19:15 – 19:45', session: 'Keynote Speech', lead: 'TBD' },
-      { npt: '07:30 – 07:45', cst: '19:45 – 20:00', session: 'Short Break', lead: '', isBreak: true },
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Lecture: Nanomedicine in Oncology: Emerging Therapeutic Strategies', lead: 'Dr. Elmer Joel Millán Casarrubias' },
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:00 – 10:00', cst: '21:15 – 22:15', session: 'Workshop: Designing Nanocarriers for Targeted and Controlled Drug Delivery', lead: 'Dr. Elmer Joel Millán Casarrubias' },
-      { npt: '19:00 – 21:00', cst: '—', session: 'Acoustic Night (in person)', lead: 'Organising Team', isEvent: true },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech', lead: 'TBD' },
+      { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech', lead: 'Dr. Gaj Gurung, Senior Analyst Sustainable Financing Harm Reduction International' },
+      { npt: '19:00 – 21:00', cst: '—', session: 'Acoustic Night', lead: '' },
     ],
   },
   {
     day: 'DAY 5',
     date: 'Friday, 15 January 2027',
     rows: [
-      { npt: '07:00 – 07:30', cst: '19:15 – 19:45', session: 'Keynote Speech', lead: 'TBD' },
-      { npt: '07:30 – 07:45', cst: '19:45 – 20:00', session: 'Short Break', lead: '', isBreak: true },
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Integrated Session: Sustainable Oncology: Mexican Environmental Regulations, Waste Management and Emerging Technologies for Pollution Control', lead: 'Prof. Dr. Indira Torres Sandoval' },
-      { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Participants’ Presentations', lead: 'IEF Executive Board' },
-      { npt: '09:00 – 10:00', cst: '21:15 – 22:15', session: 'Closing Ceremony', lead: 'Organising Team' },
+      { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Keynote Speech', lead: 'TBD' },
+      { npt: '09:45 – 10:15', cst: '22:00 – 22:30', session: 'Closing Ceremony', lead: '' },
     ],
   },
 ]
@@ -80,20 +83,35 @@ export const institutes = {
     url: 'https://www.ipn.mx/',
     logo: '/ipn.png',
   },
-  ewb: {
-    short: 'EWB',
-    name: 'Engineers Without Borders UK',
-    sub: 'Academic Partner',
-    url: 'https://www.ewb-uk.org/',
-    logo: '/ewb.png',
+  nus: {
+    short: '',
+    name: 'National University of Singapore',
+    sub: 'Singapore',
+    url: 'https://www.nus.edu.sg/',
+    logo: '/nus.png',
   },
-  unesco: {
-    short: 'KU',
-    name: 'UNESCO Chair in Teacher Education',
-    sub: 'School of Education, Kathmandu University',
-    url: 'https://soed.ku.edu.np/unesco-chair',
-    logo: '/unesco-chair.png',
+  lshtm: {
+    short: '',
+    name: 'Liverpool School of Tropical Medicine',
+    sub: 'Liverpool, England',
+    url: 'https://lstmed.ac.uk/',
+    logo: '/lstm.png',
   },
+  unfpa: {
+    short: '',
+    name: 'UNFPA',
+    sub: 'United Nations Population Fund',
+    url: 'https://www.unfpa.org/',
+    logo: '/unfpa.png',
+  },
+  hri: {
+    short: '',
+    name: 'Harm Reduction International',
+    sub: 'London, United Kingdom',
+    url: 'https://hri.global/',
+    logo: '/hri.png',
+  }
+  
 }
 
 /* ---------- LSDTC instructors (photo: null -> initials avatar) ---------- */
@@ -104,6 +122,13 @@ export const instructors = {
   elmer: { surname: 'Millán', name: 'Dr. Elmer Joel Millán Casarrubias', photo: elmerPhoto, pos: '50% 50%', day: 4 },
   indira: { surname: 'Torres', name: 'Prof. Dr. Indira Torres Sandoval', photo: indiraPhoto, pos: '50% 35%', day: 5 },
 }
+
+export const keynoteSpeakers = [
+  { name: 'Dr. Gaj Gurung', role: 'Harm Reduction International', photo: gajPhoto, pos: '50% 30%' },
+  { name: 'Dr. Kathleen Rose Agres', role: 'National University of Singapore', photo: kathleenPhoto, pos: '50% 30%' },
+  { name: 'Dr. Maxine Caws', role: 'Liverpool School of Tropical Medicine', photo: maxinePhoto, pos: '50% 30%' },
+  { name: 'Mr. Sriram Haridass', role: 'Country Representative, UNFPA', photo: sriramPhoto, pos: '50% 30%' },
+]
 
 /* ---------- Detailed Academic Programme (from the Academic Programme Proposal) ---------- */
 export const programme = [
@@ -128,23 +153,6 @@ export const programme = [
           'Performance, explainability, bias and limitations',
           'Case study: IxChel-I.A. — Research and Development of an AI-Based Computer-Assisted Breast Cancer Diagnostic Platform',
         ],
-      },
-      {
-        label: 'Session 2', kind: 'Interactive Workshop',
-        title: 'Exploring Artificial Intelligence through Medical Image Analysis',
-        mexico: '21:30 – 22:30', nepal: '09:15 – 10:15', minutes: 60,
-        objective: 'Evaluate an AI-based medical image classification system.',
-        contentTitle: 'Content and activities',
-        content: [
-          'Identify image processing stages',
-          'Explore a preselected imaging dataset',
-          'Observe a classifier demonstration',
-          'Interpret confusion matrices',
-          'Compare sensitivity, specificity and false negatives',
-          'Discuss limitations in clinical contexts',
-        ],
-        approach: 'Guided demonstration with public images, simulated data or duly authorized anonymized information; no advanced programming required.',
-        outcome: 'Medical image classifier performance assessment worksheet.',
       },
     ],
   },
@@ -171,25 +179,6 @@ export const programme = [
           'Emerging nanodiagnostic technologies',
         ],
       },
-      {
-        label: 'Session 2', kind: 'Interactive Workshop',
-        title: 'Designing Nanobiosensors for Early Cancer Detection',
-        mexico: '21:15 – 22:15', nepal: '09:00 – 10:00', minutes: 60,
-        objective: 'Apply nanotechnology and molecular recognition principles to the conceptual design of a cancer biomarker sensor.',
-        contentTitle: 'Content and activities',
-        content: [
-          'Identify a diagnostic need',
-          'Select a biomarker from an educational case',
-          'Select and justify a nanomaterial',
-          'Choose a molecular recognition element',
-          'Choose optical or electrochemical transduction',
-          'Draw a functional sensor diagram',
-          'Interpret a simulated calibration curve',
-          'Identify limitations and interferences',
-        ],
-        approach: 'Problem-based learning and conceptual device design integrating materials science, chemistry, biology and engineering.',
-        outcome: 'Conceptual nanobiosensor proposal and functional diagram.',
-      },
     ],
   },
   {
@@ -215,24 +204,6 @@ export const programme = [
           'Limitations and clinical implementation challenges',
         ],
       },
-      {
-        label: 'Session 2', kind: 'Interactive Workshop',
-        title: 'From Molecular Biomarkers to Clinical Applications',
-        mexico: '21:15 – 22:15', nepal: '09:00 – 10:00', minutes: 60,
-        objective: 'Identify, select and interpret cancer biomarkers in educational cases according to biological function and clinical utility.',
-        contentTitle: 'Content and activities',
-        content: [
-          'Analyze cases involving different cancer types',
-          'Identify associated biomarkers',
-          'Classify biomarkers by clinical utility',
-          'Select sample types and detection methods',
-          'Interpret simulated molecular results',
-          'Distinguish analytical validity, clinical validity and clinical utility',
-          'Discuss limitations and complementary diagnostic tools',
-        ],
-        approach: 'Case-based learning linking molecular information to diagnostic and therapeutic applications without replacing specialized medical assessment.',
-        outcome: 'Comparative biomarker worksheet with justification of selection.',
-      },
     ],
   },
   {
@@ -257,25 +228,6 @@ export const programme = [
           'Photodynamic and photothermal therapies',
           'Theranostics',
         ],
-      },
-      {
-        label: 'Session 2', kind: 'Interactive Workshop',
-        title: 'Designing Nanocarriers for Targeted and Controlled Drug Delivery',
-        mexico: '21:15 – 22:15', nepal: '09:00 – 10:00', minutes: 60,
-        objective: 'Apply nanomedicine principles to conceptual design and preliminary evaluation of controlled antitumor agent delivery.',
-        contentTitle: 'Content and activities',
-        content: [
-          'Identify a treatment challenge',
-          'Select a therapeutic agent from an educational case',
-          'Compare nanocarriers',
-          'Select targeting and release strategies',
-          'Interpret encapsulation efficiency data',
-          'Compare simulated release profiles',
-          'Identify stability, safety and biocompatibility criteria',
-          'Develop a conceptual proposal',
-        ],
-        approach: 'Solution design and comparative analysis of simulated data, justifying components, advantages and limitations.',
-        outcome: 'Conceptual nanocarrier proposal with scientific justification and preliminary release profile analysis.',
       },
     ],
   },

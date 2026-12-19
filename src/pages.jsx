@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Counter, InstituteLogo, Rotator, ScheduleTable } from './components.jsx'
-import { institutes, instructors, programme, programmeInfo } from './data.js'
+import { institutes, instructors, keynoteSpeakers, programme, programmeInfo } from './data.js'
 import logo from './assets/logo.png'
 import balPhoto from './assets/bal_chandra.jpeg'
 
@@ -132,24 +132,22 @@ export const Home = ({ onJoin }) => (
             </aside>
 
             <aside className="organizer-panel">
-              <p className="eyebrow">Academic Partners</p>
-              <div className="partner-stack">
-                <a className="partner-button" href={institutes.ewb.url} target="_blank" rel="noreferrer">
-                  <InstituteLogo inst={institutes.ewb} />
-                  <span>
-                    {institutes.ewb.name}
-                    <small>{institutes.ewb.sub}</small>
-                  </span>
-                </a>
-                <a className="partner-button" href={institutes.unesco.url} target="_blank" rel="noreferrer">
-                  <InstituteLogo inst={institutes.unesco} />
-                  <span>
-                    {institutes.unesco.name}
-                    <small>{institutes.unesco.sub}</small>
-                  </span>
-                </a>
-              </div>
-            </aside>
+  <p className="eyebrow">Knowledge Partners</p>
+  <div className="partner-stack">
+    {['nus', 'lshtm', 'unfpa', 'hri'].map((key) => {
+      const inst = institutes[key]
+      return (
+        <a key={key} className="partner-button" href={inst.url} target="_blank" rel="noreferrer">
+          <InstituteLogo inst={inst} />
+          <span>
+            {inst.name}
+            <small>{inst.sub}</small>
+          </span>
+        </a>
+      )
+    })}
+  </div>
+</aside>
           </div>
         </div>
       </div>
@@ -221,37 +219,63 @@ export const Home = ({ onJoin }) => (
 
     {/* 4. Academic Lineup */}
     <section id="people" className="section bg-white">
-      <div className="container">
-        <div className="people-intro reveal">
-          <h2 className="section-title">Academic Lineup</h2>
-        </div>
+  <div className="container">
+    <div className="people-intro reveal">
+      <h2 className="section-title">Academic Lineup</h2>
+    </div>
 
-        <div className="people-grid-flex">
-          {[{ surname: 'Luitel', name: 'Prof. Dr. Bal Chandra Luitel', photo: balPhoto, pos: '50% 25%' }, ...Object.values(instructors)]
-            .sort((a, b) => a.name.replace(/^(Prof\. |Dr\. )+/, '').localeCompare(b.name.replace(/^(Prof\. |Dr\. )+/, ''), 'en'))
-            .map((p) => {
-              const card = (
-                <>
-                  <div className="person-avatar">
-                    {p.photo ? (
-                      <img src={p.photo} alt={p.name} style={{ objectPosition: p.pos }} />
-                    ) : (
-                      <span>{p.name.replace('Prof. ', '').replace('Dr. ', '').split(' ').slice(0, 2).map((w) => w[0]).join('')}</span>
-                    )}
-                  </div>
-                  <h4>{p.name}</h4>
-                  {p.day && <p className="person-meta">Day {p.day} · {programme[p.day - 1].date.split(', ')[1].replace(' 2027', '')}</p>}
-                </>
-              )
-              return p.day ? (
-                <Link key={p.name} to={`/programme#day-${p.day}`} className="person-card person-link reveal-scale">{card}</Link>
-              ) : (
-                <article key={p.name} className="person-card reveal-scale">{card}</article>
-              )
-            })}
-        </div>
-      </div>
-    </section>
+    <div className="people-grid-flex">
+      {Object.values(instructors)
+        .sort((a, b) => a.name.replace(/^(Prof\. |Dr\. )+/, '').localeCompare(b.name.replace(/^(Prof\. |Dr\. )+/, ''), 'en'))
+        .map((p) => {
+          const card = (
+            <>
+              <div className="person-avatar">
+                {p.photo ? (
+                  <img src={p.photo} alt={p.name} style={{ objectPosition: p.pos }} />
+                ) : (
+                  <span>{p.name.replace('Prof. ', '').replace('Dr. ', '').split(' ').slice(0, 2).map((w) => w[0]).join('')}</span>
+                )}
+              </div>
+              <h4>{p.name}</h4>
+              {p.day && <p className="person-meta">Day {p.day} · {programme[p.day - 1].date.split(', ')[1].replace(' 2027', '')}</p>}
+            </>
+          )
+          return p.day ? (
+            <Link key={p.name} to={`/programme#day-${p.day}`} className="person-card person-link reveal-scale">{card}</Link>
+          ) : (
+            <article key={p.name} className="person-card reveal-scale">{card}</article>
+          )
+        })}
+    </div>
+  </div>
+</section>
+
+    <section id="keynotes" className="section bg-paper">
+  <div className="container">
+    <div className="people-intro reveal">
+      <h2 className="section-title">Keynote Speakers</h2>
+    </div>
+
+    <div className="people-grid-flex">
+      {keynoteSpeakers.map((p) => (
+        <article key={p.name} className="person-card reveal-scale">
+          <div className="person-avatar">
+            {p.photo ? (
+              <img src={p.photo} alt={p.name} style={{ objectPosition: p.pos }} />
+            ) : (
+              <span>
+                {p.name.replace(/^((Prof|Dr|Mr)\. )+/, '').split(' ').slice(0, 2).map((w) => w[0]).join('')}
+              </span>
+            )}
+          </div>
+          <h4>{p.name}</h4>
+          <p className="person-meta">{p.role}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
 
     {/* 5. Post School Activities */}
     <section id="post-school" className="section post-school">
