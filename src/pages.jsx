@@ -98,7 +98,6 @@ export const Home = ({ onJoin }) => (
             <p className="hero-meta">
               <strong>Dates:</strong> Monday, 11 January – Friday, 15 January 2027 · <strong>Mode:</strong> Hybrid
               <br />
-              <strong>Daily Window:</strong> 07:00 – 10:00 NPT (UTC+05:45) · 19:15 – 22:15 CST (UTC−06:00, previous day)
             </p>
             <div className="hero-actions">
               <button type="button" className="btn btn-teal btn-lg" onClick={onJoin}>
