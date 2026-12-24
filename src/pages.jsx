@@ -133,7 +133,7 @@ export const Home = ({ onJoin }) => (
             <aside className="organizer-panel">
   <p className="eyebrow">Knowledge Partners</p>
   <div className="partner-stack">
-    {['nus', 'lshtm', 'unfpa', 'hri'].map((key) => {
+    {['nus', 'lshtm'].map((key) => {
       const inst = institutes[key]
       return (
         <a key={key} className="partner-button" href={inst.url} target="_blank" rel="noreferrer">
