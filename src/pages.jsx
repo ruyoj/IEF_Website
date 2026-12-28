@@ -81,18 +81,7 @@ export const Home = ({ onJoin }) => (
             <p className="eyebrow">Winter School, January 11 – 15, 2027</p>
             <h1 className="hero-title">
               Tackling Cancer <br />
-              <em>Through</em>{' '}
-              <Rotator
-                words={[
-                  'Interdisciplinary',
-                  'Engineering',
-                  'Economic',
-                  'Scientific',
-                  'Medical',
-                  'Legal & Environmental',
-                  'Social',
-                ]}
-              />{' '}
+              <em>Through</em> Interdisciplinary <br />
               Lenses
             </h1>
             <p className="hero-meta">

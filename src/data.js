@@ -7,6 +7,8 @@ import gajPhoto from './assets/gaj_gurung.jpeg'
 import kathleenPhoto from './assets/kathleen_agres.jpeg'
 import maxinePhoto from './assets/maxine_caws.jpeg'
 import sriramPhoto from './assets/sriram_haridass.jpeg'
+import parasPhoto from './assets/paras_nath.png'
+import syedPhoto from './assets/syed_abdul.jpg'
 
 /* ---------- Registration Google Form URL (replace with your live Google Form link) ---------- */
 export const registrationFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSdw6Tj-OJyYEx-GkyxWUeOzTFWimmkDgXxXla0NQPgWyMIjnw/viewform?usp=sharing&ouid=104607720127040270089"
@@ -22,7 +24,7 @@ export const winterSchoolSchedule = [
       { npt: '09:00 – 09:15', cst: '21:15 – 21:30', session: 'Short Break', lead: '', isBreak: true },
       { npt: '09:15 – 10:00', cst: '21:30 – 22:15', session: 'Invited Speech (in person)', lead: 'TBD' },
       { npt: '10:00 – 10:15', cst: '22:15 – 22:30', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '10:15 – 11:00', cst: '22:30 – 23:15', session: 'Keynote Speech (in person)', lead: 'Mr. Sriram Haridass, Country Representative UNFPA (Health Law)' },
+      { npt: '10:15 – 11:00', cst: '22:30 – 23:15', session: 'Keynote Lecture (in person)', lead: 'Mr. Sriram Haridass, Country Representative UNFPA (Health Law)' },
       { npt: '11:00 – 11:30', cst: '23:15 – 23:45', session: 'Formal Inauguration Ceremony', lead: '' },
     ],
   },
@@ -32,9 +34,9 @@ export const winterSchoolSchedule = [
     rows: [
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Lecture: Functional Nanomaterials for Next-Generation Cancer Diagnostics (online)', lead: 'Prof. Dr. Yazmín Mariela Hernández Rodríguez' },
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech (in person)', lead: 'TBD' },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Keynote Lecture (in person)', lead: 'Prof. Dr. Syed Abdul Hamid, University of Dhaka (Health Economics)' },
       { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech (in person)', lead: 'TBD' },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Lecture (in person)', lead: 'Prof. Dr. Paras Nath Yadav, Tribhuvan University' },
       { npt: '14:00 – 17:00', cst: '—', session: 'Heritage Visit', lead: '' },
     ],
   },
@@ -46,7 +48,7 @@ export const winterSchoolSchedule = [
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
       { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech (in person)', lead: 'TBD' },
       { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech (in person)', lead: 'Dr. Kathleen Rose Agres, National University of Singapore (Music and Health)' },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Lecture (in person)', lead: 'Dr. Kathleen Rose Agres, National University of Singapore (Music and Health)' },
       { npt: '11:00 – 15:00', cst: '—', session: 'Hike', lead: '' },
     ],
   },
@@ -58,7 +60,7 @@ export const winterSchoolSchedule = [
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
       { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Invited Speech (in person)', lead: 'TBD' },
       { npt: '09:45 – 10:00', cst: '22:00 – 22:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Speech (in person)', lead: 'Dr. Gaj Gurung, Harm Reduction International (Health Finance/ Economics)' },
+      { npt: '10:00 – 10:45', cst: '22:15 – 23:00', session: 'Keynote Lecture (in person)', lead: 'Dr. Gaj Gurung, Harm Reduction International (Health Finance/ Economics)' },
       { npt: '19:00 – 21:00', cst: '—', session: 'Musical Night', lead: '' },
     ],
   },
@@ -68,7 +70,7 @@ export const winterSchoolSchedule = [
     rows: [
       { npt: '07:45 – 08:45', cst: '20:00 – 21:00', session: 'Integrated Session: Sustainable Oncology: Mexican Environmental Regulations, Waste Management and Emerging Technologies for Pollution Control (online)', lead: 'Prof. Dr. Indira Torres Sandoval' },
       { npt: '08:45 – 09:00', cst: '21:00 – 21:15', session: 'Short Break', lead: '', isBreak: true },
-      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Keynote Speech (in person)', lead: 'Dr. Maxine Caws, Liverpool School of Tropical Medicine' },
+      { npt: '09:00 – 09:45', cst: '21:15 – 22:00', session: 'Keynote Lecture (in person)', lead: 'Dr. Maxine Caws, Liverpool School of Tropical Medicine' },
       { npt: '09:45 – 10:15', cst: '22:00 – 22:30', session: 'Closing Ceremony', lead: '' },
     ],
   },
@@ -128,6 +130,8 @@ export const keynoteSpeakers = [
   { name: 'Dr. Kathleen Rose Agres', role: 'National University of Singapore', photo: kathleenPhoto, pos: '50% 30%' },
   { name: 'Dr. Maxine Caws', role: 'Liverpool School of Tropical Medicine', photo: maxinePhoto, pos: '50% 30%' },
   { name: 'Mr. Sriram Haridass', role: 'Country Representative, UNFPA', photo: sriramPhoto, pos: '50% 30%' },
+  { name: 'Prof. Dr. Paras Nath Yadav', role: 'Tribhuvan University', photo: parasPhoto, pos: '50% 30%' },
+  { name: 'Prof. Dr. Syed Abdul Hamid', role: 'University of Dhaka (Health Economics)', photo: syedPhoto, pos: '50% 30%' }
 ]
 
 /* ---------- Detailed Academic Programme (from the Academic Programme Proposal) ---------- */
